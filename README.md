@@ -199,6 +199,6 @@ por Microsoft.
 </p>
 
 <p align="center">
-  <em>Never stop evolving.</em> 🦋
+  <em>Never stop evolving</em> 🦋
 </p>
 <!-- markdownlint-enable MD033 -->
