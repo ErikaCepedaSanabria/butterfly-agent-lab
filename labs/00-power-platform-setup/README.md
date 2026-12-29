@@ -97,7 +97,7 @@ de suficiente capacidad de almacenamiento.
 4. Abre la pestaña Resumen.
 5. Comprueba la utilización por tipo de almacenamiento.
 
-![Ejemplo de capacidad de almacenamiento de Dataverse](images/01-dataverse-capacity.webp)
+![Ejemplo de capacidad de almacenamiento de Dataverse](images/01-dataverse-capacity.png)
 
 Para crear un entorno de espacio aislado (Sandbox), necesitamos
 disponer de al menos 1 GB de capacidad de base de datos libre.
@@ -135,6 +135,8 @@ la capacidad disponible y cómo se distribuye entre los entornos.
 > [!TIP]
 > Configurar alertas y controlar la distribución de créditos
 > permite realizar pruebas con mayor control sobre el consumo.
+
+<!-- Separación entre alertas -->
 
 > [!WARNING]
 > Disponer de Copilot Credits no implica tener cubiertas
